@@ -62,6 +62,3 @@ A one-pager / slide deck summarizes:
 - **Operational bottlenecks**  
 - **Customer engagement strategies**  
 - **Profitability insights**  
-
-   git clone https://github.com/yourusername/ecommerce-insights.git
-   cd ecommerce-insights
